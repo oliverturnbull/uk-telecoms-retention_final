@@ -37,7 +37,7 @@ python -m src.evaluate --infile reports/model_scored.parquet
 
 ## Generate plots for slides
 ```bash
-python -m src.plots --infile reports/model_scored.parquet --metrics reports/metrics.json --outdir reports/figures
+python -m src.plots --infile reports/model_scored.parquet --outdir reports/figures
 ```
 Produces:
 - `lift_curve.png`
